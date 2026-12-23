@@ -77,4 +77,4 @@ A magic tee is normally characterised by two quantities:
 
 ## Conclusion
 
-*(Write your own.)*
+The characteristics of the magic tree was studied and verified
